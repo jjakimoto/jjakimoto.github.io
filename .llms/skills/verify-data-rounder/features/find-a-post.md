@@ -20,7 +20,7 @@ A reader finds an article from the homepage, the menu, a tag, a category or sear
 Preconditions: the verification post is in the preview.
 
 - **Home.** The post's title and summary are visible.
-- **Menu.** Chooses each menu entry. Posts and Archive link to the post, Tags lists "Verification", and About names the author.
+- **Menu.** Chooses each menu entry. Posts and Archive link to the post, Tags lists "Verification", and About links to GitHub.
 - **Terms.** The tag and category pages link to the post.
 - **Search.** Types a phrase that appears only in the post's code, then chooses the result. The post opens.
 - **Missing.** Opens `/no-such-page/`. The status is 404 and the page says so.

@@ -209,8 +209,8 @@ def find_posts(browser, _copy):
     menu = page.locator("#menu")
     post_link = page.get_by_role("link", name=f"post link to {TITLE}")
     tag_link = page.locator("main").get_by_role("link", name="Verification")
-    about_text = page.locator("main").get_by_text("Tomoaki Fujii")
-    for name, expected in (("Posts", post_link), ("Archive", post_link), ("Tags", tag_link), ("About", about_text)):
+    about_link = page.locator("main").get_by_role("link", name="GitHub")
+    for name, expected in (("Posts", post_link), ("Archive", post_link), ("Tags", tag_link), ("About", about_link)):
         menu.get_by_role("link", name=name).click()
         check(f"find: {name} in the menu shows what it should", expected.first.is_visible())
         capture(page, f"find-{name.lower()}")
