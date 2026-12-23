@@ -2,7 +2,7 @@
 
 These articles are from the 2016–2018 version of Data Rounder, which was built with Pelican. They are kept for reference and aren't part of the current site.
 
-The text is unchanged. Only the image links were edited, to point at each article's own `images/` folder.
+The text is unchanged except for the author name and the image links, which point at each article's own `images/` folder.
 
 | Date | Article | Summary |
 |---|---|---|

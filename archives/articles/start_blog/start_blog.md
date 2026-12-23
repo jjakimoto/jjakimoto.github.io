@@ -3,7 +3,7 @@ Slug: start_blog
 Date: 2018-03-01 12:00
 Category: Others
 Tags: Blog
-Author: Tomoaki Fujii
+Author: jjakimoto
 Status: published
 
 
@@ -82,7 +82,7 @@ needed by Pelican.
 
 > Where do you want to create your new web site? [.]
 > What will be the title of this web site? Data Rounder
-> Who will be the author of this web site? Tomoaki Fujii
+> Who will be the author of this web site? jjakimoto
 > What will be the default language of this web site? [en]
 > Do you want to specify a URL prefix? e.g., http://example.com   (Y/n) n
 > Do you want to enable article pagination? (Y/n)
@@ -179,7 +179,7 @@ Slug: first-post
 Date: 2018-03-01 12:00
 Category: Blogs
 Tags: Pelican, Data Science
-author: Tomoaki Fujii
+author: jjakimoto
 Summary: My first post, read it to find out.
 Status: published
 ```

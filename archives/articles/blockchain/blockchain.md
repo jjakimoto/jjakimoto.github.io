@@ -3,7 +3,7 @@ Slug: blockchain
 Date: 2018-06-22 12:00
 Category: Blockchain
 Tags: Blockchain
-Author: Tomoaki Fujii
+Author: jjakimoto
 Status: published
 
 Blockchain is one of the hottest technologies as well as AI/Machine Learning. Indeed,

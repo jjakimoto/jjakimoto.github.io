@@ -3,7 +3,7 @@ Slug: finance_labeling
 Date: 2018-09-22 12:00
 Category: Mahine Learning
 Tags: Finance
-Author: Tomoaki Fujii
+Author: jjakimoto
 Status: published
 
 Predicting future stock price movement is known difficult due to low signal-to-noise ratio

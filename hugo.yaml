@@ -41,7 +41,7 @@ markup:
           inline: [['\(', '\)']]
 
 params:
-  author: Tomoaki Fujii
+  author: jjakimoto
   description: Notes on AI and machine learning, software engineering, and quantitative finance.
   mainSections: [posts]
   homeInfoParams:

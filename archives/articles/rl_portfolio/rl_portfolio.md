@@ -3,7 +3,7 @@ Slug: rl_portfolio
 Date: 2018-10-11 12:00
 Category: Machine Learning
 Tags: Reinforcement Learning
-Author: Tomoaki Fujii
+Author: jjakimoto
 Status: draft
 
 

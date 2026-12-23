@@ -3,7 +3,7 @@ Slug: bayes_opt
 Date: 2018-03-11 12:00
 Category: Machine Learning
 Tags: AutoML
-Author: Tomoaki Fujii
+Author: jjakimoto
 Status: published
 
 
