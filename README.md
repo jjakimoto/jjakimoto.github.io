@@ -33,6 +33,8 @@ You don't need to install Hugo: the first command you run downloads the version 
 5. When it's ready, set `draft: false`, run `make verify`, and push to `master`. A push doesn't publish.
 6. To publish, open **Actions → Site → Run workflow** on GitHub.
 
+Before the first publish, open **Settings → Pages** on GitHub and set **Source** to **GitHub Actions**. You only do this once.
+
 ## Writing
 
 **Math.** Set `math: true` in the front matter. Write inline math as `\( x^2 \)` and display math as `$$ x^2 $$`. A single `$` is an ordinary dollar sign. Invalid LaTeX stops the build.
