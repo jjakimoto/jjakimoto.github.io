@@ -45,7 +45,7 @@ Before the first publish, open **Settings → Pages** on GitHub and set **Source
 {{< figure src="loss.svg" alt="What the figure shows" caption="What to take from it" >}}
 ```
 
-**Scripts.** List a script's dependencies [inside the script](https://docs.astral.sh/uv/guides/scripts/#declaring-script-dependencies), so `uv run plot.py` works on its own. See `content/posts/understanding-gradient-descent/plot.py`.
+**Scripts.** List a script's dependencies [inside the script](https://docs.astral.sh/uv/guides/scripts/#declaring-script-dependencies), so `uv run plot.py` works on its own.
 
 ## Updating versions
 
