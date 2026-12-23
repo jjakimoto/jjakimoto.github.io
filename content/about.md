@@ -1,12 +1,12 @@
 ---
 title: About
-summary: Machine learning engineer and former quant trader, writing about AI coding and finance.
+summary: Machine learning engineer and former quant trader, writing about AI and finance.
 hideMeta: true
 ShowToc: false
 hiddenInRss: true
 ---
 
-I'm a machine learning engineer interested in AI coding and finance.
+I'm a machine learning engineer interested in AI and finance.
 
 Previously, I was a quant trader at a proprietary trading firm, where I worked on market making in crypto and futures markets. These days, I'm addicted to AI coding.
 

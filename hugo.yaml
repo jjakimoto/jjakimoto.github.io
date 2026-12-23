@@ -1,7 +1,7 @@
 baseURL: https://jjakimoto.github.io/
 locale: en-us
 title: Data Rounder
-copyright: © Tomoaki Fujii
+copyright: © jjakimoto
 
 enableRobotsTXT: true
 pagination:
