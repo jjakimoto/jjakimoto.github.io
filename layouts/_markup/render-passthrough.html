@@ -1,0 +1,11 @@
+{{- /* Renders LaTeX at build time, so pages need the KaTeX stylesheet but no JavaScript. */ -}}
+{{- if not .Page.Params.math -}}
+  {{- errorf "%s contains math: set \"math: true\" in its front matter" .Page.File.Path -}}
+{{- end -}}
+{{- with try (transform.ToMath .Inner (dict "displayMode" (eq .Type "block") "output" "htmlAndMathml")) -}}
+  {{- with .Err -}}
+    {{- errorf "Invalid LaTeX in %s: %s" $.Page.File.Path . -}}
+  {{- else -}}
+    {{- .Value -}}
+  {{- end -}}
+{{- end -}}

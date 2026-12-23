@@ -1,0 +1,14 @@
+/* Wide equations scroll inside their own box instead of widening the page. */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 4px 0;
+}
+
+.cite {
+  margin-top: var(--content-gap);
+}
+
+.cite h2 {
+  font-size: 24px;
+}

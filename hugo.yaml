@@ -1,0 +1,61 @@
+baseURL: https://jjakimoto.github.io/
+locale: en-us
+title: Data Rounder
+copyright: © Tomoaki Fujii
+
+enableRobotsTXT: true
+pagination:
+  pagerSize: 10
+
+module:
+  proxy: https://proxy.golang.org,direct
+  imports:
+    - path: github.com/adityatelange/hugo-PaperMod
+
+taxonomies:
+  category: categories
+  tag: tags
+
+outputs:
+  home: [html, rss, json] # json is the search index
+
+menus:
+  main:
+    - { name: Posts, pageRef: /posts, weight: 10 }
+    - { name: Archive, pageRef: /archives, weight: 20 }
+    - { name: Search, pageRef: /search, weight: 30 }
+    - { name: Tags, pageRef: /tags, weight: 40 }
+    - { name: About, pageRef: /about, weight: 50 }
+
+markup:
+  highlight:
+    noClasses: false
+  goldmark:
+    renderer:
+      unsafe: false
+    extensions:
+      passthrough:
+        enable: true
+        delimiters: # no single $, so dollar amounts stay plain text
+          block: [['$$', '$$'], ['\[', '\]']]
+          inline: [['\(', '\)']]
+
+params:
+  author: Tomoaki Fujii
+  description: Notes on AI and machine learning, software engineering, and quantitative finance.
+  mainSections: [posts]
+  homeInfoParams:
+    title: Welcome to Data Rounder
+    content: >-
+      I write to learn by teaching. Here are my notes on AI and machine learning,
+      software engineering, and quantitative finance.
+  ShowReadingTime: true
+  ShowToc: true
+  TocOpen: false
+  ShowPostNavLinks: true
+  ShowCodeCopyButtons: true
+  ShowRssButtonInSectionTermList: true
+  assets:
+    favicon: favicon.ico
+  search:
+    fields: [title, tags, summary, content]

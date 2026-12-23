@@ -1,0 +1,17 @@
+{{- if and .IsPage (eq .Type "posts") }}
+{{- $lastName := lower (index (last 1 (split site.Params.author " ")) 0) }}
+{{- $bibtex := printf `@article{%s%s-%s,
+  title   = {%s},
+  author  = {%s},
+  journal = {%s},
+  year    = {%s},
+  month   = {%s},
+  url     = {%s}
+}` $lastName (.Date.Format "2006") .File.ContentBaseName
+   (replaceRE `([&%$#_])` `\$1` .Title) site.Params.author site.Title
+   (.Date.Format "2006") (.Date.Format "Jan") .Permalink }}
+<section class="post-content md-content cite" aria-labelledby="cite-this-article">
+  <h2 id="cite-this-article">Cite this article</h2>
+  {{ transform.Highlight $bibtex "bibtex" }}
+</section>
+{{- end }}

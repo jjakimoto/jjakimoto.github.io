@@ -1,0 +1,4 @@
+CheckExternal: false
+CheckDoctype: false
+EnableCache: false
+EnableLog: false
