@@ -4,7 +4,11 @@ on:
   pull_request:
   push:
     branches: [master]
-  workflow_dispatch: # publishes the site
+  workflow_dispatch:
+
+# Publishes only for `make publish` or a run started by hand.
+env:
+  PUBLISH: ${{ github.ref == 'refs/heads/master' && (github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'Publish the site') }}
 
 permissions:
   contents: read
@@ -15,6 +19,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-24.04
+    outputs:
+      publish: ${{ env.PUBLISH }}
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-go@v6
@@ -23,14 +29,14 @@ jobs:
       - uses: astral-sh/setup-uv@v7
       - run: make check
       - run: make build
-      - if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/master'
+      - if: env.PUBLISH == 'true'
         uses: actions/upload-pages-artifact@v4
         with:
           path: public
 
   deploy:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/master'
     needs: build
+    if: needs.build.outputs.publish == 'true'
     runs-on: ubuntu-24.04
     permissions:
       pages: write

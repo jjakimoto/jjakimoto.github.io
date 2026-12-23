@@ -12,7 +12,7 @@ The author sets `draft: false` and publishes. Only finished posts go live.
 ## How to get to it (user POV)
 
 - Run `make build` and `make check`.
-- On GitHub, open Actions, choose Site, then Run workflow.
+- Run `make publish`, or on GitHub open Actions, choose Site, then Run workflow.
 
 ## Driving it with verify.py
 

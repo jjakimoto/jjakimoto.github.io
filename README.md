@@ -22,6 +22,7 @@ You don't need to install Hugo: the first command you run downloads the version 
 | `make build` | Production build into `public/`; fails on warnings |
 | `make check` | Check internal links and images, without drafts |
 | `make verify` | Test the site in a real browser; evidence goes to `.verify/` |
+| `make publish` | Push `master` and put it live |
 | `make new-post TITLE="My Title"` | Create a draft in `content/posts/my-title/` |
 
 ## From idea to published post
@@ -30,8 +31,8 @@ You don't need to install Hugo: the first command you run downloads the version 
 2. Write in `content/posts/my-title/index.md`. Fill in `summary`, `categories` and `tags`, and delete the headings you don't need.
 3. Put figures, and any script that makes them, in the same folder.
 4. Review it at <http://localhost:1313>. The port never changes.
-5. When it's ready, set `draft: false`, run `make verify`, and push to `master`. A push doesn't publish.
-6. To publish, open **Actions → Site → Run workflow** on GitHub.
+5. When it's ready, set `draft: false`, run `make verify`, and commit.
+6. Run `make publish`. The site is live in about a minute. An ordinary `git push` doesn't publish.
 
 Before the first publish, open **Settings → Pages** on GitHub and set **Source** to **GitHub Actions**. You only do this once.
 

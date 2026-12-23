@@ -6,7 +6,7 @@ PORT := 1313
 
 HUGO := uvx --from hugo==$(HUGO_VERSION) hugo
 
-.PHONY: serve build check verify new-post
+.PHONY: serve build check verify new-post publish
 
 serve: ## Preview at http://localhost:$(PORT), including drafts
 	$(HUGO) server --port $(PORT) --buildDrafts --navigateToChanged --renderToMemory
@@ -26,3 +26,7 @@ new-post: ## Create a draft: make new-post TITLE="My Title"
 	@slug=$$(printf '%s' "$$TITLE" | tr '[:upper:]' '[:lower:]' | sed -E 's/[^a-z0-9]+/-/g; s/^-+//; s/-+$$//'); \
 	if [ -z "$$slug" ]; then echo 'Usage: make new-post TITLE="My Title"' >&2; exit 1; fi; \
 	HUGO_POST_TITLE="$$TITLE" $(HUGO) new content "posts/$$slug/index.md"
+
+publish: ## Put everything committed on master live
+	git commit --allow-empty --only -m "Publish the site"
+	git push origin master

@@ -14,8 +14,8 @@ This is a personal blog whose purpose is learning by teaching. Setup, commands a
 
 ## Publishing
 
-- The repo is public. Running the `Site` workflow by hand publishes the site; a push doesn't.
-- Never push, run that workflow, or change `draft: true` without the author's explicit approval.
+- The repo is public. `make publish` puts the site live; an ordinary push doesn't.
+- Never push, run `make publish`, or change `draft: true` without the author's explicit approval.
 
 ## Writing
 
