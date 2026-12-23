@@ -3,8 +3,8 @@ name: Site
 on:
   pull_request:
   push:
-    branches: [main]
-  workflow_dispatch:
+    branches: [master]
+  workflow_dispatch: # publishes the site
 
 permissions:
   contents: read
@@ -23,13 +23,13 @@ jobs:
       - uses: astral-sh/setup-uv@v7
       - run: make check
       - run: make build
-      - if: github.ref == 'refs/heads/main'
+      - if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/master'
         uses: actions/upload-pages-artifact@v4
         with:
           path: public
 
   deploy:
-    if: github.ref == 'refs/heads/main'
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/master'
     needs: build
     runs-on: ubuntu-24.04
     permissions:

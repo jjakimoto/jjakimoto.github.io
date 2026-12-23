@@ -9,12 +9,13 @@ This is a personal blog whose purpose is learning by teaching. Setup, commands a
 - `archetypes/posts.md`: the template behind `make new-post`
 - `layouts/`, `assets/css/extended/`: overrides of the PaperMod theme
 - `static/katex/`: math stylesheet and fonts
+- `.llms/skills/verify-data-rounder/`: browser tests, and a map of what each one covers
 - `archives/articles/`: old articles, not published; leave them alone
 
 ## Publishing
 
-- The repo is public, and every push to `main` publishes the site.
-- Never push, merge, or change `draft: true` without the author's explicit approval.
+- The repo is public. Running the `Site` workflow by hand publishes the site; a push doesn't.
+- Never push, run that workflow, or change `draft: true` without the author's explicit approval.
 
 ## Writing
 
@@ -27,4 +28,4 @@ This is a personal blog whose purpose is learning by teaching. Setup, commands a
 
 - Prefer built-in Hugo and PaperMod features. Override the theme in `layouts/` or `assets/`; never edit it.
 - Don't add tools or dependencies until a real post needs them.
-- Before you say a change is done, run `make check` and `make build`, and look at the affected pages in `make serve` on phone and desktop widths.
+- Before you say a change is done, run `make verify` and look at its screenshots. `.llms/skills/verify-data-rounder/SKILL.md` explains it.
